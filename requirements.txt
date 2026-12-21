@@ -1,0 +1,6 @@
+jax[cuda13]==0.10.1
+optax==0.2.8
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.10.9
+scikit-learn==1.8.0

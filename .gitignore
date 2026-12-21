@@ -1,0 +1,7 @@
+venv*/
+data/
+results*/
+figures/
+__pycache__/
+*.log
+gmsh_frac_file.*

@@ -1,0 +1,8 @@
+numpy==1.26.4
+scipy==1.17.1
+networkx==3.7
+shapely==2.2.0
+numba==0.68.1
+gmsh==4.11.1
+meshio==5.3.5
+typing_extensions==4.16.0

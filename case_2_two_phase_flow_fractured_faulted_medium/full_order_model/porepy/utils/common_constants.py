@@ -1,0 +1,64 @@
+from __future__ import annotations
+
+
+DISCRETIZATION = "discretization"
+
+COUPLING_DISCRETIZATION = "coupling_discretization"
+
+PRIMARY_VARIABLES = "primary_variables"
+
+PARAMETERS = "parameters"
+
+DISCRETIZATION_MATRICES = "discretization_matrices"
+
+TIME_STEP_SOLUTIONS = "time_step_solutions"
+ITERATE_SOLUTIONS = "iterate_solutions"
+
+NANO = 1e-9
+MICRO = 1e-6
+MILLI = 1e-3
+CENTI = 1e-2
+DECI = 1e-1
+KILO = 1e3
+MEGA = 1e6
+GIGA = 1e9
+
+SECOND = 1.0
+MINUTE = 60 * SECOND
+HOUR = 60 * MINUTE
+DAY = 24 * HOUR
+YEAR = 365 * DAY
+
+KILOGRAM = 1.0
+GRAM = 1e-3 * KILOGRAM
+
+METER = 1.0
+CENTIMETER = CENTI * METER
+MILLIMETER = MILLI * METER
+KILOMETER = KILO * METER
+
+DARCY = 9.869233e-13
+MILLIDARCY = MILLI * DARCY
+
+PASCAL = 1.0
+BAR = 100000 * PASCAL
+ATMOSPHERIC_PRESSURE = 101325 * PASCAL
+
+
+GRAVITY_ACCELERATION = 9.80665 * METER / SECOND**2
+
+CELSIUS = 1.0
+KELVIN = 1.0
+
+JOULE = 1.0
+
+MOLE = 1.0
+
+RADIAN = 1.0
+
+
+
+
+
+
+NEWTON = KILOGRAM * METER / SECOND**2
